@@ -1,7 +1,7 @@
 //! The catalog of synonyms: what resolves, what never does, and every refusal at load.
 
-use fs_format_synonyms::{MAX_TEXT, SynonymProblem, Synonyms};
 use fs_core_value::CheckedName;
+use fs_format_synonyms::{MAX_TEXT, SynonymProblem, Synonyms};
 
 const DATA: &str = include_str!("../data/command-words.toml");
 
