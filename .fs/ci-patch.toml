@@ -1,0 +1,6 @@
+# CI patch by sha (branch only, NEVER on a landing head): fs-core-format 0.1.0 is not indexed yet, so the chain is patched by git.
+[registries.freesynergy]
+index = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/main/crates/"
+
+[patch.freesynergy]
+fs-core-format = { git = "https://github.com/FreeSynergy-Net/fs-core-format", rev = "6f52961fd1187a9b544e5880efe5cf0957b9d8b5" }
