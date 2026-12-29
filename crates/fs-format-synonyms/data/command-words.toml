@@ -1,0 +1,14 @@
+# Our command word -> the standard names that mean the same. Stored lower-case; the reader folds case.
+# A standard's name is a synonym only where the meaning is the same. HTTP, OData and SCIM verbs are never synonyms.
+# The WebDAV names COPY and MOVE and the CMIS name query equal our words copy, move and query after case folding.
+# Version words (lock, checkout, ...) are not entered yet: no canonical word is defined for them.
+[word]
+create = ["createdocument", "createitem"]
+get = ["getobject"]
+update = ["updateproperties"]
+delete = ["deleteobject"]
+move = ["moveobject"]
+copy = []
+list = ["getchildren"]
+query = []
+changes = ["getcontentchanges"]

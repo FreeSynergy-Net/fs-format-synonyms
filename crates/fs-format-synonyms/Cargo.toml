@@ -1,0 +1,19 @@
+[package]
+name = "fs-format-synonyms"
+description = "The standard names (CMIS, WebDAV) as synonyms of our command words: one catalog and its checked reader"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+readme = "README.md"
+
+[dependencies]
+fs-core-format.workspace = true
+fs-core-value.workspace = true
+toml.workspace = true
+
+[lints]
+workspace = true
